@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #fff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu a {
+    margin: 0px 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin-left: -750px;
+}
+
+.duvidas {
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.parte1 {
+    position: relative;
+    height: 85vh;
+    background: url('https://thumbs.dreamstime.com/b/fundo-abstrato-de-programa%C3%A7%C3%A3o-do-c%C3%B3digo-fonte-97912751.jpg?w=992') center/cover no-repeat;;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+h2{
+    font-size: 3rem;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    border-radius: 5px;
+    box-shadow: 7px 7px 13px 0 rgba(50, 50, 50, 0.22);
+    padding: 20px;
+    margin: 20px;
+    width: 400px;
+    transition: all 0.3s ease-out;
+    background-color: whitesmoke;
+    gap: 20px;
+
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.card p {
+    color: #a3a5ae;
+    font-size: 16px;
+
+}
+
+.img2 {
+    float: right;
+    max-width: 360px;
+    max-height: 300px;
+}
+
+.link-saiba {
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: mistyrose;
+    display: flex;
+    text-align: center;
+}
+
+.logo2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    
